@@ -1,0 +1,5 @@
+Flask>=2.0
+yara-python>=4.0
+pikepdf>=7.0
+pdfminer.six>=20201018
+requests>=2.25

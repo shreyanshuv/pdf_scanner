@@ -1,0 +1,61 @@
+{
+  "file": "uploads\\Junior_cyber_security_analyst_certification.pdf",
+  "timestamp": "2025-10-02 19:52:53",
+  "hash": "e1f85d6675acdc1f4c6bcaeaff0ad46a3d790062f2c3bc97e0f1ecc8cbb925ae",
+  "verdict": "SUSPICIOUS",
+  "reasons": [
+    "yara_matches:PDF_Suspicious_Actions,PDF_Encryption_Or_Obfuscation",
+    "high_entropy_streams:7"
+  ],
+  "yara_matches": [
+    "PDF_Suspicious_Actions",
+    "PDF_Encryption_Or_Obfuscation"
+  ],
+  "local_signature": false,
+  "metadata": {
+    "high_entropy_streams": [
+      {
+        "entropy": 7.65,
+        "size": 664
+      },
+      {
+        "entropy": 7.97,
+        "size": 107036
+      },
+      {
+        "entropy": 7.84,
+        "size": 10181
+      },
+      {
+        "entropy": 7.97,
+        "size": 16640
+      },
+      {
+        "entropy": 7.92,
+        "size": 36230
+      },
+      {
+        "entropy": 7.94,
+        "size": 18418
+      },
+      {
+        "entropy": 7.99,
+        "size": 20664
+      }
+    ],
+    "pages": 1,
+    "encrypted": false,
+    "docinfo": {
+      "/CreationDate": "D:20250719131131+00'00'",
+      "/Producer": "openhtmltopdf.com"
+    },
+    "text_sample": "This certificate is awarded to\n\nMohammad Sonde\n\nfor successfully completing\n\nJunior Cybersecurity Analyst Career Path Exam\n\noffered by Networking Academy\n\nthrough the Cisco Networking Academy program.\n\nLynn Bloomer\nDirector\nCisco Networking Academy\n\n19 Jul 2025\nCompletion Date\n\n\f"
+  },
+  "vt": {
+    "error": "vt_response_404"
+  },
+  "reason_details": [
+    "YARA rule(s) matched: PDF_Suspicious_Actions,PDF_Encryption_Or_Obfuscation",
+    "High entropy streams detected"
+  ]
+}

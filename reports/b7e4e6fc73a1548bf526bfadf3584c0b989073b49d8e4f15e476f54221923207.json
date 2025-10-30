@@ -1,0 +1,36 @@
+{
+  "file": "uploads\\suspicious.pdf",
+  "timestamp": "2025-10-02 20:31:10",
+  "hash": "b7e4e6fc73a1548bf526bfadf3584c0b989073b49d8e4f15e476f54221923207",
+  "verdict": "SUSPICIOUS",
+  "reasons": [
+    "yara_matches"
+  ],
+  "reason_details": [
+    "The PDF contains suspicious patterns detected by rules: PDF_Contains_JavaScript, PDF_Suspicious_Actions",
+    "File uploaded to VirusTotal for scanning; results may appear after some time."
+  ],
+  "yara_matches": [
+    "PDF_Contains_JavaScript",
+    "PDF_Suspicious_Actions"
+  ],
+  "local_signature": false,
+  "metadata": {
+    "pages": 1,
+    "encrypted": false,
+    "docinfo": {},
+    "text_sample": "Suspicious PDF - contains OpenAction JavaScript object\n\n\f"
+  },
+  "vt": {
+    "status": "uploaded",
+    "response": {
+      "data": {
+        "type": "analysis",
+        "id": "ZTM4ZGNlMzA1NDhiY2M5NDhjZDUwZDk3ZDg1N2ZlNzM6MTc1OTQxNzI3Mg==",
+        "links": {
+          "self": "https://www.virustotal.com/api/v3/analyses/ZTM4ZGNlMzA1NDhiY2M5NDhjZDUwZDk3ZDg1N2ZlNzM6MTc1OTQxNzI3Mg=="
+        }
+      }
+    }
+  }
+}

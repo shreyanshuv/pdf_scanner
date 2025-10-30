@@ -1,0 +1,80 @@
+{
+  "file": "uploads\\third_year_online_fee_receipt_combined.pdf",
+  "timestamp": "2025-10-02 19:52:06",
+  "hash": "03067ecce7266641e20325dc561713b6016e24f842d9a33b3fa5fc8e11416ec7",
+  "verdict": "SUSPICIOUS",
+  "reasons": [
+    "yara_matches:PDF_Encryption_Or_Obfuscation",
+    "high_entropy_streams:12"
+  ],
+  "yara_matches": [
+    "PDF_Encryption_Or_Obfuscation"
+  ],
+  "local_signature": false,
+  "metadata": {
+    "high_entropy_streams": [
+      {
+        "entropy": 7.64,
+        "size": 1578
+      },
+      {
+        "entropy": 7.99,
+        "size": 24631
+      },
+      {
+        "entropy": 7.99,
+        "size": 28423
+      },
+      {
+        "entropy": 7.99,
+        "size": 26137
+      },
+      {
+        "entropy": 7.99,
+        "size": 27713
+      },
+      {
+        "entropy": 7.97,
+        "size": 9178
+      },
+      {
+        "entropy": 7.64,
+        "size": 1578
+      },
+      {
+        "entropy": 7.99,
+        "size": 24633
+      },
+      {
+        "entropy": 7.99,
+        "size": 28030
+      },
+      {
+        "entropy": 7.99,
+        "size": 27905
+      },
+      {
+        "entropy": 7.99,
+        "size": 27659
+      },
+      {
+        "entropy": 7.98,
+        "size": 11384
+      }
+    ],
+    "pages": 2,
+    "encrypted": false,
+    "docinfo": {
+      "/ModDate": "D:20250722064740Z",
+      "/Producer": "iLovePDF"
+    },
+    "text_sample": "\f\f"
+  },
+  "vt": {
+    "error": "vt_response_404"
+  },
+  "reason_details": [
+    "YARA rule(s) matched: PDF_Encryption_Or_Obfuscation",
+    "High entropy streams detected"
+  ]
+}

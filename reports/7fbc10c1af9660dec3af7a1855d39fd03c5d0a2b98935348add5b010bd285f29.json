@@ -1,0 +1,59 @@
+{
+  "file": "uploads\\fee_receipt_2.pdf",
+  "timestamp": "2025-10-02 19:51:48",
+  "hash": "7fbc10c1af9660dec3af7a1855d39fd03c5d0a2b98935348add5b010bd285f29",
+  "verdict": "SUSPICIOUS",
+  "reasons": [
+    "yara_matches:PDF_Encryption_Or_Obfuscation",
+    "high_entropy_streams:6"
+  ],
+  "yara_matches": [
+    "PDF_Encryption_Or_Obfuscation"
+  ],
+  "local_signature": false,
+  "metadata": {
+    "high_entropy_streams": [
+      {
+        "entropy": 7.64,
+        "size": 1579
+      },
+      {
+        "entropy": 7.99,
+        "size": 24591
+      },
+      {
+        "entropy": 7.99,
+        "size": 28030
+      },
+      {
+        "entropy": 7.99,
+        "size": 28446
+      },
+      {
+        "entropy": 7.99,
+        "size": 27303
+      },
+      {
+        "entropy": 7.97,
+        "size": 8533
+      }
+    ],
+    "pages": 1,
+    "encrypted": false,
+    "docinfo": {
+      "/Author": "mohammad sonde",
+      "/CreationDate": "D:20240913214903+05'30'",
+      "/ModDate": "D:20240913214903+05'30'",
+      "/Producer": "Microsoft: Print To PDF",
+      "/Title": "PHCET"
+    },
+    "text_sample": "\f"
+  },
+  "vt": {
+    "error": "vt_response_404"
+  },
+  "reason_details": [
+    "YARA rule(s) matched: PDF_Encryption_Or_Obfuscation",
+    "High entropy streams detected"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "file": "uploads\\safe.pdf",
+  "timestamp": "2025-10-02 20:31:02",
+  "hash": "69fc4e9266bf2c61685f8d89fa56c877712c74b5d1d0500a1b628e9c5e1e964e",
+  "verdict": "LIKELY CLEAN",
+  "reasons": [],
+  "reason_details": [
+    "No suspicious content detected."
+  ],
+  "yara_matches": [],
+  "local_signature": false,
+  "metadata": {
+    "pages": 1,
+    "encrypted": false,
+    "docinfo": {},
+    "text_sample": "Safe PDF - benign sample. This is just plain text.\n\n\f"
+  },
+  "vt": null
+}

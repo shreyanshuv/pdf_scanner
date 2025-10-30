@@ -1,0 +1,35 @@
+<!-- templates/result.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Scan Result</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Scan Result</h1>
+    <div class="result-box">
+      <p><strong>File:</strong> {{ report.file }}</p>
+      <p><strong>Hash (SHA256):</strong> {{ report.hash }}</p>
+      <p><strong>Verdict:</strong>
+        <span class="verdict {{ 'malicious' if 'MALICIOUS' in report.verdict else ('suspicious' if 'SUSPICIOUS' in report.verdict else 'clean') }}">
+          {{ report.verdict }}
+        </span>
+      </p>
+      <p><strong>Reasons:</strong></p>
+      <ul>
+        {% for r in report.reasons %}
+          <li>{{ r }}</li>
+        {% endfor %}
+      </ul>
+
+      <h3>Metadata</h3>
+      <pre>{{ report.metadata | tojson(indent=2) }}</pre>
+
+      <a class="btn" href="/reports/{{ report.hash }}.json" download>Download Report (JSON)</a>
+      <a class="btn" href="/">Scan another</a>
+    </div>
+  </div>
+</body>
+</html>

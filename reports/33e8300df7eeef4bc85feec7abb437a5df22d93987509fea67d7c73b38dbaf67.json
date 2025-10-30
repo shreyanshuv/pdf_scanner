@@ -1,0 +1,26 @@
+{
+  "file": "uploads\\malicious_simulated.pdf",
+  "timestamp": "2025-10-02 20:20:31",
+  "hash": "33e8300df7eeef4bc85feec7abb437a5df22d93987509fea67d7c73b38dbaf67",
+  "verdict": "SUSPICIOUS",
+  "reasons": [
+    "yara_matches:PDF_Contains_JavaScript,PDF_Suspicious_Actions"
+  ],
+  "yara_matches": [
+    "PDF_Contains_JavaScript",
+    "PDF_Suspicious_Actions"
+  ],
+  "local_signature": false,
+  "metadata": {
+    "pages": 1,
+    "encrypted": false,
+    "docinfo": {},
+    "text_sample": "Simulated Malicious PDF - contains exploit-like structures but NO payload.\n\n\f"
+  },
+  "vt": {
+    "error": "vt_response_404"
+  },
+  "reason_details": [
+    "YARA rule(s) matched: PDF_Contains_JavaScript,PDF_Suspicious_Actions"
+  ]
+}

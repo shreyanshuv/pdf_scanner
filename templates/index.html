@@ -1,0 +1,32 @@
+<!-- templates/index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PDF Scanner — Cyber Awareness</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Cyber Awareness PDF Scanner</h1>
+    <form id="uploadForm" action="/upload" method="post" enctype="multipart/form-data">
+      <div class="file-row">
+        <input type="file" name="pdf_file" accept="application/pdf" required />
+        <button type="submit" class="btn">Upload & Scan</button>
+      </div>
+    </form>
+
+    <div id="note" class="note">
+      <strong>Note:</strong> Files are scanned server-side. VirusTotal lookups are optional (configure VT API key).
+    </div>
+
+    <div id="lastReports" class="reports">
+      <h3>Recent Reports</h3>
+      <ul id="reportsList"></ul>
+    </div>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

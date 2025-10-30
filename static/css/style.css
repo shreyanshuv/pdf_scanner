@@ -1,0 +1,14 @@
+/* static/css/style.css */
+body { font-family: Inter, Arial, sans-serif; background:#f6f7fb; color:#222; margin:0; padding:20px; }
+.container { max-width:900px; margin:30px auto; background:white; border-radius:10px; padding:24px; box-shadow:0 8px 30px rgba(20,20,40,0.06); }
+h1 { margin:0 0 16px 0; }
+.file-row { display:flex; gap:8px; align-items:center; }
+input[type=file] { flex:1; }
+.btn { background:#2b7cff; color:white; padding:10px 14px; border-radius:6px; text-decoration:none; border:none; cursor:pointer; }
+.btn:hover { opacity:0.95; }
+.note { margin-top:12px; padding:10px; background:#fff9e6; border-left:4px solid #ffd54a; border-radius:6px; }
+.reports { margin-top:20px; }
+.result-box pre { background:#f4f6fb; padding:12px; border-radius:6px; overflow:auto; }
+.verdict.malicious { color:white; background:#b00020; padding:3px 8px; border-radius:6px; }
+.verdict.suspicious { color:#5a3800; background:#ffd8a8; padding:3px 8px; border-radius:6px; }
+.verdict.clean { color:#0b6d3b; background:#dff7e6; padding:3px 8px; border-radius:6px; }
